@@ -39,7 +39,7 @@ h3{font-size:24px;line-height:1.2;letter-spacing:-.045em;font-weight:760}
 .split{display:grid;grid-template-columns:35% 1fr;gap:6%}.entry{display:grid;grid-template-columns:1fr auto;align-items:center;gap:15px;padding:19px 0;border-bottom:1px solid var(--line)}.entry:first-child{padding-top:0}.entry:last-child{border:0}.entry b{font-size:18px;letter-spacing:-.03em}.entry strong{color:var(--blue);text-align:right;letter-spacing:-.025em}.entry small{display:block;font-size:14px;color:var(--muted);margin-top:4px}
 .about p{font-size:20px;letter-spacing:-.025em;margin-bottom:18px}.about .entry{grid-template-columns:115px 1fr;font-size:15px}.about .entry b{color:var(--blue);font-size:16px}
 footer{background:#173fdf;color:white;padding:76px 0 28px}footer h2{margin-bottom:18px}footer a:hover,footer button:hover{color:#d6e3ff}.links{flex-wrap:wrap;margin:34px 0 68px}.links a{border-bottom:1px solid #ffffff70;padding-bottom:3px}.bottom{font-size:14px;border-top:1px solid #ffffff66;padding-top:24px}
-dialog{width:min(580px,92%);border:0;border-radius:20px;background:var(--paper);padding:34px;color:inherit}dialog::backdrop{background:#09102bab;backdrop-filter:blur(5px)}dialog h3{font-size:32px;margin:18px 0}dialog p{margin:18px 0}dialog .sub{margin-bottom:26px}body:has(dialog[open]){overflow:hidden}.close{font-size:30px;line-height:1;padding:4px 8px}
+dialog{width:min(580px,92%);border:0;border-radius:20px;background:var(--paper);padding:34px;color:inherit}dialog::backdrop{background:#09102bab;backdrop-filter:blur(5px)}dialog h3{font-size:32px;margin:18px 0}dialog p{margin:18px 0}#slides:not([hidden]){display:inline-block;padding:12px;color:var(--blue);font-weight:650}dialog .sub{margin-bottom:26px}body:has(dialog[open]){overflow:hidden}.close{font-size:30px;line-height:1;padding:4px 8px}
 #menu{display:none}
 @media(max-width:1000px){.wrap{width:90%}.grid{grid-template-columns:repeat(2,1fr)}.hero{gap:4%;padding:52px 0}.band>div{padding-left:7%}nav{gap:20px}.cta .pill{padding:13px 17px}figcaption{font-size:11px}.split{grid-template-columns:31% 1fr}.split h2{font-size:40px}.band span{font-size:13px}}
 @media(max-width:760px){header{height:70px;position:relative;gap:16px}.brand{font-size:20px}.logo{width:29px}header>.pill{margin-left:auto;font-size:13px;padding:8px 13px;gap:6px}#menu{display:block;font-size:24px;width:32px}nav{display:none}nav.open{display:grid;position:absolute;top:100%;background:var(--paper);width:100%;padding:25px 8px;z-index:4;box-shadow:0 16px 14px #191e3010}.hero,.split{grid-template-columns:1fr;gap:0}.hero{padding:38px 0 48px}.status{font-size:13px}h1{font-size:clamp(70px,19vw,104px);margin:24px 0 20px}.role{font-size:clamp(20px,5.7vw,27px)}.intro{margin:12px 0 22px}.visual{width:85%;margin:50px auto 0;max-width:410px}.photo{padding:8px 8px 0}.shot{aspect-ratio:1.05}figcaption{padding:12px 4px;font-size:10px}.cta{gap:9px}.cta .pill{padding:13px 16px;font-size:14px;gap:9px}.band{grid-template-columns:1fr 1fr;gap:24px 12px}.band>div:nth-child(3){padding:0;border:0}.band span{font-size:12px}.band strong{font-size:26px}section{padding:54px 0}h2{margin-bottom:24px}.filters button{font-size:13px;padding:7px 12px}.entry b{font-size:16px}.entry strong{font-size:15px}.entry small{font-size:13px}.about p{font-size:18px}.about .entry{grid-template-columns:90px 1fr}.links{gap:16px;margin-bottom:40px}footer{padding-top:50px}dialog{padding:23px}}
@@ -63,7 +63,7 @@ dialog{width:min(580px,92%);border:0;border-radius:20px;background:var(--paper);
 <svg class="star" viewBox="-60 -60 120 120" aria-hidden="true"><g stroke="currentColor" stroke-width="16"><path d="M0-58V58M-58 0H58M-41-41 41 41M-41 41 41-41"/></g></svg></div></div>
 <div class="band"><div><strong>1-е место</strong><span>Олимпиада по ИИ · II этап</span></div><div><strong>2 / 300</strong><span>Хакатон «По страницам»</span></div><div><strong>Silver</strong><span>FAIO · топ-10 команд финала</span></div><div><strong>Bronze</strong><span>Kaggle · CAFA 6</span></div></div>
 <section id="projects"><div class="mono">01 / Портфолио</div><h2>Мои проекты</h2>
-<div class="filters" aria-label="Фильтр проектов"></div><div class="grid"></div><div style="text-align:center"><button class="pill" id="more" style="margin-top:38px">Показать все 10 проектов ↓</button></div></section>
+<div class="filters" aria-label="Фильтр проектов"></div><div class="grid"></div><div style="text-align:center"><button class="pill" id="more" style="margin-top:38px">Показать все проекты ↓</button></div></section>
 <section id="results" class="split"><div><div class="mono">02 / Результаты</div><h2>Достижения</h2></div><div>
 <div class="entry"><div><b>Всероссийская олимпиада по ИИ</b><small>2026 · второй этап · II уровень РСОШ</small></div><strong>1-е место</strong></div>
 <div class="entry"><div><b>FAIO 2026</b><small>Международная олимпиада по ИИ и ML</small></div><strong>Серебро · топ-10 команд</strong></div>
@@ -75,9 +75,8 @@ dialog{width:min(580px,92%);border:0;border-radius:20px;background:var(--paper);
 </div></section>
 <section id="about" class="split"><div><div class="mono">03 / Профиль</div><h2>Обо мне</h2></div><div class="about">
 <p>Я Андрей, живу в Москве и учусь в 11-м классе. Машинным обучением занимаюсь три года. Учился в Deep Learning School МФТИ и на курсе по ИИ от Т-Банка.</p>
-<p>Люблю аналитику за возможность проверить свою интуицию. Самое интересное начинается, когда цифры спорят с первой гипотезой. В таких случаях я могу надолго залипнуть в данных.</p>
-<p>А ещё мне нравится смотреть на задачи глазами предпринимателя. Допустим, модель предсказала, кто из клиентов уйдёт. Кому предложить скидку? Кто остался бы и без неё? И окупится ли вся эта затея?</p>
-<p>Эти два увлечения привели меня на олимпиаду по анализу данных DANO и бизнес-олимпиаду «Дедлайн».</p>
+<p>Больше всего люблю задачи, где нужно понять, чему именно учить модель. В рекомендациях книг хочется угадать вкус читателя и при этом дать ему шанс открыть новый жанр. А как понять, что клиент остался с банком, если он по-прежнему открывает приложение, но почти перестал платить картой?</p>
+<p>Второй вопрос мы с командой разбирали в финале DANO. Мне нравится доводить такие задачи до конкретного решения для продукта. Бизнес-задачи я решал и на олимпиаде «Дедлайн».</p>
 <div class="entry"><b>RecSys</b>ALS, BPR, Item2Vec, CatBoostRanker, Transformer</div>
 <div class="entry"><b>Vision</b>PyTorch, YOLO, DAT-2, SigLIP, TTA</div>
 <div class="entry"><b>Tabular ML</b>CatBoost, LightGBM, TabM, Optuna</div>
@@ -87,11 +86,12 @@ dialog{width:min(580px,92%);border:0;border-radius:20px;background:var(--paper);
 <footer id="contact"><div class="wrap"><div class="mono" style="color:white">04 / Контакты</div><h2>Давай обсудим проект</h2><p>Если ищешь стажёра в ML или собираешь команду на хакатон, напиши мне.</p>
 <div class="links"><a href="https://t.me/Andrei_diffurs">Telegram ↗</a><a href="mailto:andreiganin09@gmail.com">andreiganin09@gmail.com ↗</a><a href="https://github.com/AndreiGanin2910">GitHub ↗</a><a href="https://www.kaggle.com/qwertyyyy769492">Kaggle ↗</a></div>
 <div class="row bottom"><span>© 2026 Андрей Ганин</span><a href="#top">Наверх ↑</a></div></div></footer>
-<dialog aria-labelledby="title"><div class="row"><span class="mono" id="kind"></span><button class="close" aria-label="Закрыть">×</button></div><h3 id="title"></h3><p id="story"></p><b id="metric"></b><p class="sub" id="tools"></p><a id="code" class="pill primary" target="_blank" rel="noopener">Код на GitHub ↗</a></dialog>
+<dialog aria-labelledby="title"><div class="row"><span class="mono" id="kind"></span><button class="close" aria-label="Закрыть">×</button></div><h3 id="title"></h3><p id="story"></p><b id="metric"></b><p class="sub" id="tools"></p><a id="code" class="pill primary" target="_blank" rel="noopener">Код на GitHub ↗</a> <a id="slides" href="https://github.com/AndreiGanin2910/payroll_program_analysis/blob/main/DANO.pdf" target="_blank" rel="noopener" hidden>Презентация ↗</a></dialog>
 <script>
 const data=[
 ['Computer Vision','Олимпиада по ИИ 2026','Восстановление изображений и детекция торнадо по серии кадров.','1-е место · второй этап','Vseross-AI-2026-2stage-Top-1','Дообучил DAT-2 для четырёхкратного повышения разрешения. Для поиска торнадо объединил предсказания YOLO26s на соседних кадрах. Ещё в двух задачах планировал астрономические наблюдения методом Монте-Карло и классифицировал переменные объекты по фотометрическим признакам.','DAT-2 · YOLO26s · CatBoost · Monte Carlo'],
 ['RecSys','По страницам','Как подобрать читателю книги и сохранить разнообразие жанров.','2-е место из 300 команд','Hackathon-by-pages-2-place-RecSys','Собрал кандидатов из шести моделей коллаборативной фильтрации. Добавил текстовые признаки и Item2Vec. Для обучения ранжирования использовал временные срезы, а затем переставлял книги с учётом жанрового разнообразия.','ALS · BPR · TF-IDF · Item2Vec · CatBoostRanker'],
+['Tabular ML','DANO · Зарплата ушла. Что остаётся?','Как меняются траты и входы в приложение после ухода с зарплатного проекта?','Финал DANO 2026/27','payroll_program_analysis','С командой «Фанаты Иркутска» изучили данные 6 791 клиента Т-Банка. Активными считали тех, кто сохранил больше половины прежнего объёма трат и больше половины числа сессий. С помощью логистической регрессии сравнили два прогноза для каждого клиента, меняя только признак наличия накопительного счёта или вклада. Со сбережениями модель оценивала вероятность сохранить активность в среднем на 16,34 п. п. выше. Это не доказывает, что открытие счёта удержит клиента. Я предложил, кому и когда показывать виджет.','Python · pandas · Логистическая регрессия · Бутстреп'],
 ['Аудио','RuCode × МТС','Как отличить синтезированную речь от голоса человека.','Public score 99,20','Rucode-2026-Top_6-Task-C','Объединил спектральные и фазовые признаки с представлениями wav2vec 2.0. Проверил, как модели справляются с незнакомыми дикторами и способами синтеза. В репозитории есть код обучения, инференса и готовые веса.','wav2vec 2.0 · LightGBM · SVM'],
 ['RecSys','Avito ML Cup 2026','Ранжирование объявлений по истории действий пользователя.','NDCG 0,3814','Avito-ML-Cup-2026-RecSys','Transformer сопоставляет каждое объявление с историей из 256 событий или меньше. Оценки моделей нормализуются внутри ленты. Для пустой истории используется LightGBM. Один из компонентов учитывает более поздние показы, поэтому этот вариант рассчитан на пакетную обработку.','Transformer · Cross-attention · LightGBM · OOF'],
 ['Tabular ML','Data Fusion 2026','Прогноз интереса миллиона клиентов к 41 банковскому продукту.','Топ-60 · Private ROC-AUC 0,845','Data-Fusion-top-60','Подготовил 2 441 признак и обучил бустинги и нейросети для задач с разным балансом классов. Для каждого продукта отдельно подбирал, как объединить ранги прогнозов моделей.','LightGBM · CatBoost · PyTorch · TabM'],
@@ -103,7 +103,7 @@ const data=[
 ]
 const $=s=>document.querySelector(s),dialog=$('dialog')
 function art(i){
-const [bg,ink]=[['#214cf1','#bcf3ff'],['#ffad71','#822317'],['#102d2b','#83ffcf'],['#e1dcfc','#462ab7'],['#14285b','#88b5ff'],['#f6dd70','#572f11'],['#c6f0e6','#086559'],['#fdcabb','#b92613'],['#bacffd','#132588'],['#202127','#edff85']][i]
+const [bg,ink]=[['#214cf1','#bcf3ff'],['#ffad71','#822317'],['#102d2b','#83ffcf'],['#e1dcfc','#462ab7'],['#14285b','#88b5ff'],['#f6dd70','#572f11'],['#c6f0e6','#086559'],['#fdcabb','#b92613'],['#bacffd','#132588'],['#202127','#edff85'],['#ffdd44','#302114']][i]
 let g=''
 for(let k=0;k<52;k++){
  let d=''
@@ -111,6 +111,7 @@ for(let k=0;k<52;k++){
  const x=j*4-10,t=k/51, a=x/500, pi=Math.PI
  let y=0
  if(i%5===0)y=100+t*230-155*Math.exp(-((a-.62+.19*t)**2*22+(t-.42)**2*8))-70*Math.exp(-((a-.22)**2*44+t*t*7))+14*Math.sin(a*11+t*5)
+ if(i===10)y=147+52*(t-.5)+Math.sin(a*7+1)*28+(t-.5)*210/(1+Math.exp(-14*(a-.53)))
  if(i%5===1)y=110+130*t-135*Math.cos(a*3.9-2.65+t*1.9)*Math.sin(1+t)
  if(i%5===2)y=146+(t-.5)*84*Math.sin(12*a+3*t)+Math.sin(a*17+t*3)*Math.exp(-((a-.5)**2)*7)*98
  if(i%5===3)y=118+105*Math.sin(a*4+6.28*t)*(.6+a*.55)+18*Math.cos(9*a+t*4)
@@ -123,10 +124,11 @@ return '<svg viewBox="0 0 500 278" preserveAspectRatio="xMidYMid slice" aria-hid
 }
 const buttons=data.map(([cat,name,desc,result,repo,story,tools],i)=>{
 const el=document.createElement('button');el.className='card'
-el.innerHTML='<div class="art">'+art(i)+'<span class="tag">'+cat+'</span></div><h3>'+name+' <span class="arr">↗</span></h3><p>'+desc+'</p><div class="meta">'+result+'</div>'
-el.onclick=()=>{for(const [k,v] of Object.entries({kind:cat,title:name,story,metric:result,tools}))$('#'+k).textContent=v;$('#code').href='https://github.com/AndreiGanin2910/'+repo;dialog.showModal()}
+el.innerHTML='<div class="art">'+art(i===2?10:i>2?i-1:i)+'<span class="tag">'+cat+'</span></div><h3>'+name+' <span class="arr">↗</span></h3><p>'+desc+'</p><div class="meta">'+result+'</div>'
+el.onclick=()=>{for(const [k,v] of Object.entries({kind:cat,title:name,story,metric:result,tools}))$('#'+k).textContent=v;$('#code').href='https://github.com/AndreiGanin2910/'+repo;$('#slides').hidden=repo!=='payroll_program_analysis';dialog.showModal()}
 $('.grid').append(el);return el})
 const more=$('#more')
+more.textContent='Показать все '+data.length+' проектов ↓'
 function show(cat,expanded=false){
  buttons.forEach((x,i)=>x.hidden=cat==='Все'?(!expanded&&i>=6):!data[i][0].includes(cat))
  more.style.display=cat==='Все'&&!expanded?'inline-flex':'none'
